@@ -7,6 +7,5 @@ order: 55
 type: "journal"
 status: "published"
 doi: "10.1016/j.ress.2026.113503"
-pdf: "https://authors.elsevier.com/a/1nnRP3OQ%7EfozsI"
 abstract: ""
 ---
